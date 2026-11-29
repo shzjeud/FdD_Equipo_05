@@ -15,21 +15,21 @@ Buscamos aportar a la mejora de la salud y el bienestar de las personas. Nos int
 
 **Meta 3.9:** Reducir sustancialmente el número de muertes y enfermedades producidas por productos químicos peligrosos y por la contaminación del aire, el agua y el suelo.
 
-![imagealt](https://github.com/shzjeud/FdD_Equipo_05/blob/de07b7e19ca35142dcb288dbffc9019dedbeffaa/Recursos/Im%C3%A1genes/ODS3.png)
+![imagealt](https://github.com/shzjeud/FdD_Equipo_05/blob/de07b7e19ca35142dcb288dbffc9019dedbeffaa/Recursos/Im%C3%A1genes%20del%20README/ODS3.png)
 
 ### 💼 ODS 8: Trabajo Decente y Crecimiento Económico
 Buscamos contribuir a la promoción de condiciones laborales seguras y adecuadas para los trabajadores. Consideramos especialmente importante la prevención de riesgos y la protección de la seguridad y salud de las personas en actividades laborales de alto riesgo.
 
 **Meta 8.8:** Proteger los derechos laborales y promover entornos de trabajo seguros y protegidos para todos los trabajadores.
 
-![image alt](https://github.com/shzjeud/FdD_Equipo_05/blob/5aac54a223f357881af25cd516a804c3455e33b8/Recursos/Im%C3%A1genes/ods_8_480x219.jpg)
+![image alt](https://github.com/shzjeud/FdD_Equipo_05/blob/5aac54a223f357881af25cd516a804c3455e33b8/Recursos/Im%C3%A1genes%20del%20README/ods_8_480x219.jpg)
 
 ### 🏭 ODS 9: Industria, Innovación e Infraestructura
 Como estudiantes de ingeniería, este objetivo es el eje de nuestra formación. Nos interesa analizar cómo la infraestructura y los procesos industriales pueden influir en la seguridad, eficiencia y sostenibilidad de las actividades productivas, especialmente en contextos donde existen condiciones de trabajo de mayor riesgo.
 
 **Meta 9.4:** Modernizar la infraestructura y reconvertir las industrias para que sean sostenibles, utilizando los recursos con mayor eficiencia y promoviendo tecnologías y procesos más limpios.
 
-![image alt](https://github.com/shzjeud/FdD_Equipo_05/blob/273c053b20773f26b74f3c701b3ca76277854212/Recursos/Im%C3%A1genes/sdg_9_480x219.jpg)
+![image alt](https://github.com/shzjeud/FdD_Equipo_05/blob/273c053b20773f26b74f3c701b3ca76277854212/Recursos/Im%C3%A1genes%20del%20README/sdg_9_480x219.jpg)
 
 ### ⚠️ Nuestra problemática a abordar
 
@@ -49,7 +49,7 @@ Por ello, nos enfocaremos en comprender cómo las condiciones ambientales presen
 
 ## 📸 Fotografía del Equipo  
 <p align="center">
-<img width="1408" height="768" alt="imagen_alumnos_IA" src="./Recursos/Imágenes/equipo.png">
+<img width="1408" height="768" alt="imagen_alumnos_IA" src="./Recursos/Im%C3%A1genes%20del%20README/equipo.png">
   <em>Figura 1. Fotografía del equipo 05</em>
 </p>
 
@@ -59,11 +59,11 @@ Por ello, nos enfocaremos en comprender cómo las condiciones ambientales presen
 
 | Foto | Nombre | Rol | Intereses | Correo institucional |
 |------|--------|-----|-----------|----------------------|
-| <img src="/Recursos/Imágenes/Soriano.png" width="90"/> | Richard Aaron Soriano Cordova | Líder del equipo | Innovación social, sostenibilidad | richard.soriano@upch.pe |
-| <img src="/Recursos/Imágenes/Saldaña.png" width="90"/> | Jose Gonzalo Saldaña Rodriguez | Responsable de investigación | Gestión ambiental, desarrollo comunitario | jose.saldana@upch.pe |
-| <img src="/Recursos/Imágenes/Chuyma.jpeg" width="90"/> | Willian Chuyma Vargas | Diseñador/a | Diseño de prototipos, creatividad aplicada | willian.chuyma@upch.pe |
-| <img src="/Recursos/Imágenes/Jara.jpeg" width="90"/> | Amador Antonio Jara Castañeda | Encargado/a de documentación | Comunicación científica, redacción técnica | amador.jara@upch.pe |
-| <img src="/Recursos/Imágenes/Chávez.jpeg" width="90"/> | Jose Fernando Chavez Lozano | Programador/a - Modelador/a | Programación, análisis de datos, simulación | jose.chavez@upch.pe | 
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Soriano.png" width="90"/> | Richard Aaron Soriano Cordova | Líder del equipo | Innovación social, sostenibilidad | richard.soriano@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Saldaña.png" width="90"/> | Jose Gonzalo Saldaña Rodriguez | Responsable de investigación | Gestión ambiental, desarrollo comunitario | jose.saldana@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Chuyma.jpeg" width="90"/> | Willian Chuyma Vargas | Diseñador/a | Diseño de prototipos, creatividad aplicada | willian.chuyma@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Jara.jpeg" width="90"/> | Amador Antonio Jara Castañeda | Encargado/a de documentación | Comunicación científica, redacción técnica | amador.jara@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Ch%C3%A1vez.jpeg" width="90"/> | Jose Fernando Chavez Lozano | Programador/a - Modelador/a | Programación, análisis de datos, simulación | jose.chavez@upch.pe | 
 
 ---
 
