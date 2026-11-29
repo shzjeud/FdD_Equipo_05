@@ -49,7 +49,7 @@ Por ello, nos enfocaremos en comprender cómo las condiciones ambientales presen
 
 ## 📸 Fotografía del Equipo  
 <p align="center">
-<img width="1408" height="768" alt="imagen_alumnos_IA" src="./Recursos/Im%C3%A1genes%20del%20README/equipo.png">
+<img width="1408" height="768" alt="Foto Grupal" src="./Recursos/Im%C3%A1genes%20del%20README/Foto%20Grupal.png">
   <em>Figura 1. Fotografía del equipo 05</em>
 </p>
 
@@ -59,11 +59,11 @@ Por ello, nos enfocaremos en comprender cómo las condiciones ambientales presen
 
 | Foto | Nombre | Rol | Intereses | Correo institucional |
 |------|--------|-----|-----------|----------------------|
-| <img src="/Recursos/Im%C3%A1genes%20del%20README/Soriano.png" width="90"/> | Richard Aaron Soriano Cordova | Líder del equipo | Innovación social, sostenibilidad | richard.soriano@upch.pe |
-| <img src="/Recursos/Im%C3%A1genes%20del%20README/Saldaña.png" width="90"/> | Jose Gonzalo Saldaña Rodriguez | Responsable de investigación | Gestión ambiental, desarrollo comunitario | jose.saldana@upch.pe |
-| <img src="/Recursos/Im%C3%A1genes%20del%20README/Chuyma.jpeg" width="90"/> | Willian Chuyma Vargas | Diseñador/a | Diseño de prototipos, creatividad aplicada | willian.chuyma@upch.pe |
-| <img src="/Recursos/Im%C3%A1genes%20del%20README/Jara.jpeg" width="90"/> | Amador Antonio Jara Castañeda | Encargado/a de documentación | Comunicación científica, redacción técnica | amador.jara@upch.pe |
-| <img src="/Recursos/Im%C3%A1genes%20del%20README/Ch%C3%A1vez.jpeg" width="90"/> | Jose Fernando Chavez Lozano | Programador/a - Modelador/a | Programación, análisis de datos, simulación | jose.chavez@upch.pe | 
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Richard%20Soriano.png" width="90"/> | Richard Aaron Soriano Cordova | Líder del equipo | Innovación social, sostenibilidad | richard.soriano@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Gonzalo%20Salda%C3%B1a.png" width="90"/> | Jose Gonzalo Saldaña Rodriguez | Responsable de investigación | Gestión ambiental, desarrollo comunitario | jose.saldana@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/William%20Chuyma.jpeg" width="90"/> | Willian Chuyma Vargas | Diseñador/a | Diseño de prototipos, creatividad aplicada | willian.chuyma@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Amador%20Jara.jpeg" width="90"/> | Amador Antonio Jara Castañeda | Encargado/a de documentación | Comunicación científica, redacción técnica | amador.jara@upch.pe |
+| <img src="/Recursos/Im%C3%A1genes%20del%20README/Jose%20Ch%C3%A1vez.jpeg" width="90"/> | Jose Fernando Chavez Lozano | Programador/a - Modelador/a | Programación, análisis de datos, simulación | jose.chavez@upch.pe | 
 
 ---
 
