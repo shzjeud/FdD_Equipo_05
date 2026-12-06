@@ -4,4 +4,4 @@
 
 2. OPI – Ficha de detalles de la invención
 
-[OPI - Ficha de detalles de la invención.pdf](https://github.com/user-attachments/files/35928972/OPI.-.Ficha.de.detalles.de.la.invencion.pdf)
+[OPI - Ficha de detalles de la invención.pdf](https://github.com/user-attachments/files/35929330/OPI.-.Ficha.de.detalles.de.la.invencion.pdf)
